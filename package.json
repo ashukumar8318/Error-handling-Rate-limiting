@@ -1,0 +1,24 @@
+{
+  "name": "error-handling-rate-limiting",
+  "version": "1.0.0",
+  "description": "Error handling # Error-handling-Rate-limiting",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ashukumar8318/Error-handling-Rate-limiting.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ashukumar8318/Error-handling-Rate-limiting/issues"
+  },
+  "homepage": "https://github.com/ashukumar8318/Error-handling-Rate-limiting#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
